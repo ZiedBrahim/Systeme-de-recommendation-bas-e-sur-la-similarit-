@@ -1,0 +1,9 @@
+item_id,name,type,allergene,stock
+101,Pizza Italienne,Italien,aucun,10
+102,Tacos Épicés,Mexicain,arachides,0
+103,Croissant,Français,gluten,5
+104,Salade Niçoise,Français,aucun,20
+201,Café,Boisson,aucun,15
+202,Thé,Boisson,aucun,15
+203,Soda,Boisson,aucun,15
+204,Eau Minérale,Boisson,aucun,15

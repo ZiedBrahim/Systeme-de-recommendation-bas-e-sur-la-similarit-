@@ -1,0 +1,5 @@
+user_id,age,allergies,preferences
+1,30,gluten,"101,103,201"
+2,25,aucun,"102,202"
+3,45,arachides,"103,104"
+4,35,aucun,"101,104,203"

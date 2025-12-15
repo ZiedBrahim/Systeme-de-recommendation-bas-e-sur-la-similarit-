@@ -1,0 +1,8 @@
+pydantic
+fastapi
+uvicorn
+scikit-learn
+numpy
+pandas
+redis
+requests
